@@ -1,0 +1,32 @@
+{
+  "name": "betting-bill-telegram-monitor",
+  "version": "1.0.0",
+  "description": "Read-only monitor for authorized betting bill notifications via Telegram.",
+  "main": "dist/main.js",
+  "scripts": {
+    "dev": "tsx src/main.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/main.js",
+    "login": "tsx src/main.ts --login",
+    "test:parser": "tsx src/parsers/billParser.test.ts",
+    "test:telegram": "tsx src/telegram/telegramLocalTest.ts",
+    "lint": "eslint \"src/**/*.ts\""
+  },
+  "dependencies": {
+    "axios": "^1.17.0",
+    "dotenv": "^16.4.7",
+    "pino": "^9.6.0",
+    "playwright": "^1.49.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "@types/node": "^22.10.2",
+    "eslint": "^9.17.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.18.2"
+  },
+  "engines": {
+    "node": ">=22.5"
+  }
+}
